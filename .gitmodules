@@ -1,0 +1,18 @@
+[submodule "configs/blackarch-config-openbox"]
+	path = configs/blackarch-config-openbox
+	url = ../blackarch-config-openbox.git
+[submodule "configs/blackarch-config-x11"]
+	path = configs/blackarch-config-x11
+	url = ../blackarch-config-x11.git
+[submodule "configs/blackarch-config-gtk"]
+	path = configs/blackarch-config-gtk
+	url = ../blackarch-config-gtk.git
+[submodule "configs/blackarch-config-lxdm"]
+	path = configs/blackarch-config-lxdm
+	url = ../blackarch-config-lxdm.git
+[submodule "configs/blackarch-config-bash"]
+	path = configs/blackarch-config-bash
+	url = ../blackarch-config-bash.git
+[submodule "configs/blackarch-config-vim"]
+	path = configs/blackarch-config-vim
+	url = ../blackarch-config-vim.git
